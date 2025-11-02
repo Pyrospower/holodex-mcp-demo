@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "holodex": {
+      "command": "docker",
+      "args": [
+        "run",
+        "--rm",
+        "-e",
+        "HOLODEX_API_KEY=${env.HOLODEX_API_KEY}",
+        "--network",
+        "host",
+        "holodex-mcp:0.1.0"
+      ],
+      "transport": { "stdio": {} }
+    }
+  }
+}

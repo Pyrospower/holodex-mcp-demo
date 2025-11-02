@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "holodex": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "transport": { "stdio": {} },
+      "env": {
+        "HOLODEX_API_KEY": "${env.HOLODEX_API_KEY}"
+      }
+    }
+  }
+}
