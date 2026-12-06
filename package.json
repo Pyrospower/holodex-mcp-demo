@@ -1,10 +1,10 @@
 {
   "name": "holodex-mcp-demo",
-  "version": "0.1.0",
-  "description": "Minimal MCP server for Holodex with stdio",
+  "version": "0.2.0",
+  "description": "Minimal MCP server for Holodex over stdio",
   "type": "module",
   "scripts": {
-    "build": "tsc && chmod 755 dist/index.js",
+    "build": "tsc",
     "start": "node --env-file=.env dist/index.js",
     "typecheck": "tsc --noEmit"
   },
@@ -23,11 +23,14 @@
   ],
   "dependencies": {
     "@holores/holodex": "^1.2.4",
-    "@modelcontextprotocol/sdk": "^1.20.0",
-    "zod": "^4.1.12"
+    "@modelcontextprotocol/server": "^2.4.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^24.7.2",
     "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20.6"
   }
 }
