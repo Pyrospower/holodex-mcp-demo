@@ -141,7 +141,9 @@ const offset = z
   .describe("Number of results to skip, for pagination");
 const org = z
   .string()
-  .describe("Organization name as listed on Holodex, e.g. 'Hololive'");
+  .describe(
+    "Organization name as listed on Holodex, e.g. 'Hololive'. Results may also include videos from other channels that feature a talent of this organization (collabs, clips); check each result's 'org' to tell them apart"
+  );
 const lang = z
   .string()
   .describe(
